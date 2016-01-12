@@ -14,12 +14,12 @@ Combine all parts Mar 31 – Apr 05 Bicheng Xuping Xiaocong
 
 | Task        | Date           | Member 1  | Member 2  | Member 3  |
 | ------------- |:-------------:| -----:| -----:| -----:|
-| Implement SLERP     | Jan 11 – Feb 01 | Bicheng | -----:| -----:|
-| Apply Joint Limits on BVH file      | Jan 11 – Feb 01      |   $12 | -----:| -----:|
-| Combine Task 1 & Task 2 | Feb 02 – Feb 05     |    Bicheng | -----:| -----:|
-| Script Reader | Feb 06 – Mar 30     |    $1 | Bicheng| -----:|
-| Motion Database | Feb 06 – Mar 30     |    $1 | Xuping| -----:|
-| Combine all parts | Mar 31 – Apr 05      |    $1 | Bicheng| -----:|
+| Implement SLERP     | Jan 11 – Feb 01 | Bicheng | Xiaocong| |
+| Apply Joint Limits on BVH file      | Jan 11 – Feb 01      |   Xuping | Xiaocong | |
+| Combine Task 1 & Task 2 | Feb 02 – Feb 05     |    Bicheng | Xiaocong | |
+| Script Reader | Feb 06 – Mar 30     |    Bicheng | Xiaocong | |
+| Motion Database | Feb 06 – Mar 30     |    Xuping | Xiaocong | |
+| Combine all parts | Mar 31 – Apr 05      |    Xuping | Bicheng| Xiaocong|
 
 3.) Project Deliverables This project will be posted on github: https://github.com/CMPUT496W16Project/ProjectCodes
 
