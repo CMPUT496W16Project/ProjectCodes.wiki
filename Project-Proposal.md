@@ -12,11 +12,11 @@ Combine Task 1 & Task 2 Feb 02 – Feb 05 Bicheng Xuping Xiaocong Motion Databas
 Script Reader Feb 06 – Mar 30 Bicheng Xiaocong
 Combine all parts Mar 31 – Apr 05 Bicheng Xuping Xiaocong
 
-| Task        | Date           | Member  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Task        | Date           | Member 1  | Member 2  | Member 3  |
+| ------------- |:-------------:| -----:| -----:| -----:|
+| col 3 is      | right-aligned | $1600 | -----:| -----:|
+| col 2 is      | centered      |   $12 | -----:| -----:|
+| zebra stripes | are neat      |    $1 | -----:| -----:|
 
 3.) Project Deliverables This project will be posted on github: https://github.com/CMPUT496W16Project/ProjectCodes
 
