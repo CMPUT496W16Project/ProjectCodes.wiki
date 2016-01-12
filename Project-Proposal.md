@@ -26,4 +26,18 @@
 
 ######3.) Project Deliverables This project will be posted on github: https://github.com/CMPUT496W16Project/ProjectCodes
 
-######4.) References • Rose, Charles, et al. "Efficient generation of motion transitions using spacetime constraints." Proceedings of the 23rd annual conference on Computer graphics and interactive techniques. ACM, 1996. [NEW CITATION - Needs formatting (This one is the closests to our problem)] • Arikan, Okan, and David A. Forsyth. "Interactive motion generation from examples." ACM Transactions on Graphics (TOG). Vol. 21. No. 3. ACM, 2002. [NEW CITATION - Needs formatting (Also important)] • Witkin, Andrew, and Zoran Popovic. "Motion warping." Proceedings of the 22nd annual conference on Computer graphics and interactive techniques. ACM, 1995. [NEW CITATION - Needs formatting] • Gleicher, Michael. "Motion editing with spacetime constraints." Proceedings of the 1997 symposium on Interactive 3D graphics. ACM, 1997. [NEW CITATION - Needs formatting] • J. Kang, B. Badi, Y. Zhao and D. K. Wright. "Human Motion Modeling and Simulation by Anatomical Approach" School of Engineering and Design, Brunel University http://www.brunel.ac.uk/about/acad/sed/sedstaff/design/JinshengKang/ • Masahiro Mori. "The Uncanny Valley" Energy, 7(4), pp. 33-35, 1970. Translated by Karl F. MacDorman and Takashi Minato • Min Je Park, Min Gyu Choi, Sung Yong Shin. "Human motion reconstruction from inter-frame feature correspondences of a single video stream using a motion library" Proceedings of the 2002 ACM SIGGRAPH/Eurographics symposium on Computer animation Pages 113-120, ISBN:1-58113-573-4.
+######4.) References
+***
+• Rose, Charles, et al. "Efficient generation of motion transitions using spacetime constraints." Proceedings of the 23rd annual conference on Computer graphics and interactive techniques. ACM, 1996. [NEW CITATION - Needs formatting (This one is the closests to our problem)]
+***
+• Arikan, Okan, and David A. Forsyth. "Interactive motion generation from examples." ACM Transactions on Graphics (TOG). Vol. 21. No. 3. ACM, 2002. [NEW CITATION - Needs formatting (Also important)]
+***
+• Witkin, Andrew, and Zoran Popovic. "Motion warping." Proceedings of the 22nd annual conference on Computer graphics and interactive techniques. ACM, 1995. [NEW CITATION - Needs formatting]
+***
+• Gleicher, Michael. "Motion editing with spacetime constraints." Proceedings of the 1997 symposium on Interactive 3D graphics. ACM, 1997. [NEW CITATION - Needs formatting]
+***
+• J. Kang, B. Badi, Y. Zhao and D. K. Wright. "Human Motion Modeling and Simulation by Anatomical Approach" School of Engineering and Design, Brunel University http://www.brunel.ac.uk/about/acad/sed/sedstaff/design/JinshengKang/
+***
+• Masahiro Mori. "The Uncanny Valley" Energy, 7(4), pp. 33-35, 1970. Translated by Karl F. MacDorman and Takashi Minato
+***
+• Min Je Park, Min Gyu Choi, Sung Yong Shin. "Human motion reconstruction from inter-frame feature correspondences of a single video stream using a motion library" Proceedings of the 2002 ACM SIGGRAPH/Eurographics symposium on Computer animation Pages 113-120, ISBN:1-58113-573-4.
