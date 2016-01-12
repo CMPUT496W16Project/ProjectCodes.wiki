@@ -1,7 +1,7 @@
 #Project Proposal Project Title: 3D Motion Generator
 
 ###CMPUT 496 W16
-###Data: 2016/1/10-2016/4/7
+###Date: 2016/1/10-2016/4/7
 ###Project Group Name: XXBG
 ###Group Members: XuPing Fang, Xiaocong Zhou, Bicheng Yan
 
