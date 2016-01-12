@@ -12,7 +12,7 @@ Combine Task 1 & Task 2 Feb 02 – Feb 05 Bicheng Xuping Xiaocong Motion Databas
 Script Reader Feb 06 – Mar 30 Bicheng Xiaocong
 Combine all parts Mar 31 – Apr 05 Bicheng Xuping Xiaocong
 
-| Tables        | Are           | Cool  |
+| Task        | Date           | Member  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
