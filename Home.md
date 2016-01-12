@@ -1,14 +1,5 @@
 Welcome to the our project wiki!
-{| border="1"
-|Orange
-|Apple
-|12,333.00
-|-
-|Bread
-|Pie
-|500.00
-|-
-|Butter
-|Ice cream
-|1.00
-|}
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
