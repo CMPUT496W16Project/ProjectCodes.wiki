@@ -8,9 +8,12 @@
 ####• Project Summary
 ######1.) Project Background:
 A lot of applications require large quantities of natural looking motion. Currently, motion generation falls into three main categories corresponding to three categories of animation methods:
+
 1.	Geometric-based animation: performance animation, shape transformation, parametric key-frame animation. Animated objects are locally controlled. Methods are normally driven by geometric data. Most 2D animations are geometric-based animation.
 2.	Physically-based animation: The motion is obtained by the dynamic equations of motion relating the forces, torques, constraints and mass distribution for the objects. As trajectories and velocities are obtained by solving the equations. Motion capture, and motion simulation are two typical physically-based methods.
+
 3.	Behavioral animation: animation is performed at a task level or the animated objects can obtain suitable motions based on given factors automatically. In another word, the animated objects can be considered as autonomous creatures. This type of motion generation is what our group aim at.
+
 Unfortunately, a lot of expertise is required to generate natural looking motions, even when proper physical modelling is applied to the character. A common solution to this problem is to capture motion data, and then derive a reconstructed skeleton model. However, capturing data suffers from two main issues. First, it is an expensive process. Second, it requires a lot of effort to generate data that fits application constraints. Automatic motion data generation addresses these problems by creating transitions between sample poses. The goal is to synthesize natural looking motion data that meets several constraints.
 #####2.) Project Objectives
 ######• Objective 1 Our group will develop a 3D motion generator which is able to generate smooth transitions between any random poses automatically.
