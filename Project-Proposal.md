@@ -16,9 +16,15 @@ A lot of applications require large quantities of natural looking motion. Curren
 
 Unfortunately, a lot of expertise is required to generate natural looking motions, even when proper physical modelling is applied to the character. A common solution to this problem is to capture motion data, and then derive a reconstructed skeleton model. However, capturing data suffers from two main issues. First, it is an expensive process. Second, it requires a lot of effort to generate data that fits application constraints. Automatic motion data generation addresses these problems by creating transitions between sample poses. The goal is to synthesize natural looking motion data that meets several constraints.
 #####2.) Project Objectives
-######• Objective 1 Our group will develop a 3D motion generator which is able to generate smooth transitions between any random poses automatically.
-######• Objective 2 The motion generator will be able to regulate generated motions to give smooth and natural looking motions.
-######• Objective 3 The motion generator allows customization by running script-like programming that specifies the goal of the motion and leaves the generation of the low-level instructions to the system.
+######• Objective 1:
+The motion generator can generate smooth transitions between any two random poses automatically.
+######• Objective 2:
+The motion generator will be able to adjust generated motions to give continuous and natural looking motions.
+######• Objective 3:
+The motion generator can animate the skeleton automatically through three steps: determining categories of given poses; selecting suitable intermediate motions from motion database to form a motion sequence; applying objective 1 and 2 to merge whole motion sequence and generate natural looking animations.
+######• Objective 4 (optional):
+The motion generator allows customization by running script-like programming that specifies the goal of the motion.
+
 ####• Project Methodology
 ######1.) The Project Approach Summary The first two goals are to synthesize smooth and natural looking motion data that meets several constraints. We plan on achieving that by performing two steps: first, based on natural motion data from the motion library (CMU), basic motion tracks will be generated automatically by the mathematical method (SLERP) for each joint in BVH file. Simultaneously, anatomical joint limits (degree of freedom, DOF) will be applied on the generated motions to guarantee natural looking. For customization, we plan to build a motion database, script reader, and a standardized script format which allows of efficient script reading and invoking corresponding motions from database.
 ######2.) Work Breakdown and Task Time Estimates
