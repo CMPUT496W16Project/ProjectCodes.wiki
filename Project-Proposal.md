@@ -26,17 +26,19 @@ The motion generator can animate the skeleton automatically through three steps:
 The motion generator allows customization by running script-like programming that specifies the goal of the motion.
 
 ####• Project Methodology
-######1.) The Project Approach Summary The first two goals are to synthesize smooth and natural looking motion data that meets several constraints. We plan on achieving that by performing two steps: first, based on natural motion data from the motion library (CMU), basic motion tracks will be generated automatically by the mathematical method (SLERP) for each joint in BVH file. Simultaneously, anatomical joint limits (degree of freedom, DOF) will be applied on the generated motions to guarantee natural looking. For customization, we plan to build a motion database, script reader, and a standardized script format which allows of efficient script reading and invoking corresponding motions from database.
+######1.) The Project Approach Summary
+The first two goals are to synthesize smooth and natural looking motion data that meets several constraints. We plan on achieving that by performing two steps: first, based on natural motion data from the motion library (CMU), basic motion tracks will be generated automatically by the mathematical method (SLERP) for each joint in BVH file. Simultaneously, anatomical joint limits (degree of freedom, DOF) will be applied on the generated motions to guarantee natural looking. Then, we plan to build a motion database, motion selector which can select appropriate motions from database and set the selected motion in right frames.
 ######2.) Work Breakdown and Task Time Estimates
 
-| Task        | Date           | Member 1  | Member 2  | Member 3  |
+| Task        | Time requered           | Member 1  | Member 2  | Member 3  |
 | ------------- |:-------------:| -----:| -----:| -----:|
-| Implement SLERP     | Jan 11 – Feb 01 | Bicheng | Xiaocong| |
-| Apply Joint Limits on BVH file      | Jan 11 – Feb 01      |   Xuping | Xiaocong | |
-| Combine Task 1 & Task 2 | Feb 02 – Feb 05     |    Bicheng | Xiaocong | |
-| Script Reader | Feb 06 – Mar 30     |    Bicheng | Xiaocong | |
-| Motion Database | Feb 06 – Mar 30     |    Xuping | Xiaocong | |
-| Combine all parts | Mar 31 – Apr 05      |    Xuping | Bicheng| Xiaocong|
+| Implement SLERP     | 1 week | Bicheng | Xiaocong| |
+| Apply Joint Limits on BVH file      | 1.5 weeks      |   Xuping | | |
+| Literature Review      | 1.5 weeks      |   Xiaocong | | |
+| Combine Task 1 & Task 2 (include partial report) | 3 days     |    Bicheng | Xiaocong | Xuping |
+| Motion Database | 1 week     | Xuping  | | |
+| Motion Selector | 4-6 weeks     |    Xuping | Xiaocong | Bicheng |
+| Combine all parts | 1 week      |  Xuping | Bicheng| Xiaocong|
 
 ######3.) Project Deliverables This project will be posted on github: https://github.com/CMPUT496W16Project/ProjectCodes
 
